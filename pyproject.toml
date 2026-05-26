@@ -1,0 +1,38 @@
+﻿[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tura"
+version = "0.1.0"
+description = "Targeted and untargeted relational attacks for object detection context."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pillow>=10.4",
+  "pyyaml>=6.0",
+  "requests>=2.32",
+  "scipy>=1.13",
+  "pycocotools>=2.0.8",
+  "torch>=2.4",
+  "torchvision>=0.19",
+  "lpips>=0.1.4",
+  "huggingface_hub>=0.25",
+  "tqdm>=4.66"
+]
+
+[project.optional-dependencies]
+detectors = [
+  "transformers>=4.45",
+  "ultralytics>=8.3"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
+

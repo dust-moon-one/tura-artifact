@@ -1,0 +1,11 @@
+﻿attack:
+  type: untargeted
+  epsilon: 0.062745098
+  alpha: 0.007843137
+  steps: 250
+  detection_weight: 50.0
+  context_weight: 50.0
+  target_weight: 20.0
+  lpips_threshold: 0.3
+  target_predicate: in
+

@@ -1,0 +1,14 @@
+matplotlib>=3.8
+numpy>=1.26
+pillow>=10.4
+pyyaml>=6.0
+requests>=2.32
+scipy>=1.13
+pycocotools>=2.0.8
+torch>=2.4
+torchvision>=0.19
+lpips>=0.1.4
+huggingface_hub>=0.25
+tqdm>=4.66
+transformers>=4.45
+ultralytics>=8.3

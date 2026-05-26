@@ -1,0 +1,31 @@
+﻿dataset:
+  name: coco
+  root: ${TURA_DATA_ROOT}/COCO
+  split: val2017
+  limit: 500
+
+detector:
+  name: fasterrcnn
+  score_threshold: 0.4
+
+sgg:
+  root: ${TURA_MODEL_ROOT}
+  checkpoint_name: sgtr_vg_new.pth
+  top_n: 30
+
+attack:
+  type: untargeted
+  epsilon: 0.062745098
+  alpha: 0.007843137
+  steps: 250
+  detection_weight: 50.0
+  context_weight: 50.0
+  target_weight: 20.0
+  lpips_threshold: 0.3
+  target_predicate: in
+
+output_root: ${TURA_OUTPUT_ROOT}/coco_fasterrcnn_min500
+
+
+device: cuda
+

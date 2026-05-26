@@ -1,0 +1,25 @@
+﻿dataset:
+  name: voc
+  root: ${TURA_DATA_ROOT}/VOC
+  split: VOC2007_test
+  limit:
+detector:
+  name: fasterrcnn
+  score_threshold: 0.4
+sgg:
+  root: ${TURA_MODEL_ROOT}
+  checkpoint_name: sgtr_vg_new.pth
+  top_n: 30
+attack:
+  type: untargeted
+  epsilon: 0.062745098
+  alpha: 0.007843137
+  steps: 250
+  detection_weight: 50.0
+  context_weight: 50.0
+  target_weight: 20.0
+  lpips_threshold: 0.3
+  target_predicate: in
+output_root: ${TURA_OUTPUT_ROOT}/voc_fasterrcnn
+device: cuda
+
